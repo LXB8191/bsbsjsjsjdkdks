@@ -1,0 +1,359 @@
+/* Product pages specific styles */
+
+.product-hero {
+  padding: 60px 0 80px;
+}
+
+.product-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.breadcrumb a:hover {
+  color: var(--primary);
+}
+
+.product-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  padding: 8px 14px 8px 8px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.product-badge .preview-logo {
+  width: 28px;
+  height: 28px;
+  font-size: 0.8rem;
+}
+
+.product-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5vw, 3.4rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-bottom: 20px;
+}
+
+.product-lead {
+  font-size: 1.15rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  margin-bottom: 28px;
+  max-width: 480px;
+}
+
+.product-highlights {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 24px;
+  margin-bottom: 32px;
+}
+
+.product-highlights li {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.product-cta-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.from-price {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.from-price strong {
+  color: var(--text);
+  font-size: 1.1rem;
+}
+
+/* Preview window */
+.product-preview {
+  position: relative;
+}
+
+.preview-window {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+}
+
+.preview-window-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 16px;
+  background: #f1f5f4;
+  border-bottom: 1px solid var(--border);
+}
+
+.preview-window-bar span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #d1d5db;
+}
+
+.preview-window-bar span:nth-child(1) { background: #f87171; }
+.preview-window-bar span:nth-child(2) { background: #fbbf24; }
+.preview-window-bar span:nth-child(3) { background: #34d399; }
+
+.preview-url {
+  margin-left: 12px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  background: white;
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  flex: 1;
+  max-width: 280px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.preview-window-body {
+  display: flex;
+  min-height: 320px;
+}
+
+.mock-sidebar {
+  width: 56px;
+  background: #1a1a1a;
+  flex-shrink: 0;
+}
+
+.mock-main {
+  flex: 1;
+  padding: 20px;
+  background: #fafafa;
+}
+
+.mock-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.mock-title {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.mock-date {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.mock-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.mock-metric {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.m-label {
+  display: block;
+  font-size: 0.7rem;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.m-value {
+  display: block;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.m-change {
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.m-change.up { color: #059669; }
+
+.mock-chart {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 16px;
+  height: 120px;
+}
+
+.chart-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  height: 100%;
+}
+
+.chart-bars div {
+  flex: 1;
+  background: linear-gradient(180deg, #96bf48, #5e8e3e);
+  border-radius: 4px 4px 0 0;
+  height: var(--h);
+  opacity: 0.85;
+}
+
+.preview-note {
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 14px;
+}
+
+/* Pricing */
+.pricing {
+  background: var(--bg-soft);
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 28px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.price-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 36px 32px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.price-card.featured {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 1px var(--primary), var(--shadow-lg);
+}
+
+.price-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--primary);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 14px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.price-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.price-card h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.price-amount {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+}
+
+.price-desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+
+.price-features {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 28px;
+  flex-grow: 1;
+}
+
+.price-features li {
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.full-width {
+  width: 100%;
+}
+
+/* Stripe specific colors */
+.stripe-mock .mock-sidebar {
+  background: #0a2540;
+}
+
+.stripe-mock .chart-bars div {
+  background: linear-gradient(180deg, #635bff, #4b45c6);
+}
+
+/* Revolut */
+.revolut-mock .mock-sidebar {
+  background: #000;
+}
+
+.revolut-mock .chart-bars div {
+  background: linear-gradient(180deg, #2d2d2d, #000);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .product-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .product-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .mock-metrics {
+    grid-template-columns: 1fr;
+  }
+}

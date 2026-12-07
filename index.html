@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiraBoard — Simulateurs de dashboards pixel-perfect</title>
+  <meta name="description" content="MiraBoard : des fake dashboards 1:1 de Shopify, Stripe, Revolut et plus. Éditez chaque chiffre. Idéal pour démos, contenus et présentations. Non affilié aux marques originales." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Banner disclaimer -->
+  <div class="top-banner">
+    <span>Non affilié à Shopify, Stripe, Revolut, Apple ou toute autre marque. Outil de simulation indépendant — données fictives. Usage responsable uniquement.</span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="/" class="logo">
+        <span class="logo-mark">M</span>
+        <span class="logo-text">MiraBoard</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#dashboards">Dashboards</a>
+        <a href="#features">Pourquoi nous</a>
+        <a href="#how">Comment ça marche</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#dashboards" class="btn btn-ghost">Voir les dashboards</a>
+        <a href="#cta" class="btn btn-primary">Commencer</a>
+      </div>
+      <button class="mobile-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-badge">Les fake dashboards les plus fidèles</div>
+      <h1>
+        Choisissez votre<br />
+        <span class="gradient-text">fake dashboard.</span><br />
+        Faites-le passer pour du réel.
+      </h1>
+      <p class="hero-sub">
+        Simulateurs pixel-perfect de Shopify, Stripe, Revolut, Apple Wallet et plus encore.
+        Chaque chiffre est éditable. Rendu 1:1. Conçu pour les créateurs, freelances et agences.
+      </p>
+      <div class="hero-cta">
+        <a href="#dashboards" class="btn btn-primary btn-lg">Explorer les dashboards</a>
+        <a href="#how" class="btn btn-outline btn-lg">Comment ça marche</a>
+      </div>
+      <p class="hero-note">Accès 24h à partir de 8,99 € · Accès à vie disponible</p>
+    </div>
+
+    <!-- Floating product cards preview -->
+    <div class="hero-cards">
+      <div class="preview-card card-shopify">
+        <div class="preview-header">
+          <span class="preview-logo shopify">S</span>
+          <span>Fake Shopify</span>
+          <span class="badge available">Disponible</span>
+        </div>
+        <div class="preview-body">
+          <div class="metric">
+            <span class="label">Ventes totales</span>
+            <span class="value">€48 291</span>
+          </div>
+          <div class="metric">
+            <span class="label">Commandes</span>
+            <span class="value">1 284</span>
+          </div>
+        </div>
+      </div>
+      <div class="preview-card card-stripe">
+        <div class="preview-header">
+          <span class="preview-logo stripe">S</span>
+          <span>Fake Stripe</span>
+          <span class="badge available">Disponible</span>
+        </div>
+        <div class="preview-body">
+          <div class="metric">
+            <span class="label">Volume</span>
+            <span class="value">€126 540</span>
+          </div>
+          <div class="metric">
+            <span class="label">Clients</span>
+            <span class="value">3 902</span>
+          </div>
+        </div>
+      </div>
+      <div class="preview-card card-revolut">
+        <div class="preview-header">
+          <span class="preview-logo revolut">R</span>
+          <span>Fake Revolut</span>
+          <span class="badge available">Disponible</span>
+        </div>
+        <div class="preview-body">
+          <div class="metric">
+            <span class="label">Solde</span>
+            <span class="value">€18 420</span>
+          </div>
+          <div class="metric">
+            <span class="label">Cartes</span>
+            <span class="value">4 actives</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dashboards grid -->
+  <section id="dashboards" class="section dashboards">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Catalogue</span>
+        <h2>Tous les dashboards et apps</h2>
+        <p>Choisissez un simulateur, personnalisez chaque chiffre et obtenez un rendu identique à l’original.</p>
+      </div>
+
+      <div class="dashboard-grid">
+        <!-- Shopify -->
+        <article class="dash-card">
+          <div class="dash-card-top">
+            <div class="dash-icon shopify-bg">S</div>
+            <span class="status available">Disponible</span>
+          </div>
+          <h3>Fake Shopify</h3>
+          <p>Essaie l’interface du vrai Shopify avec tes propres chiffres. Chaque cellule est éditable, rendu pixel-perfect.</p>
+          <ul class="dash-tags">
+            <li>Desktop + Mobile</li>
+            <li>100 % éditable</li>
+            <li>Mises à jour régulières</li>
+          </ul>
+          <div class="dash-footer">
+            <span class="price">À partir de <strong>10,79 €</strong></span>
+            <a href="shopify.html" class="btn btn-sm btn-primary">Voir l’offre</a>
+          </div>
+        </article>
+
+        <!-- Stripe -->
+        <article class="dash-card">
+          <div class="dash-card-top">
+            <div class="dash-icon stripe-bg">S</div>
+            <span class="status available">Disponible</span>
+          </div>
+          <h3>Fake Stripe</h3>
+          <p>Simule ton dashboard Stripe : paiements, clients, facturation et revenus en temps réel.</p>
+          <ul class="dash-tags">
+            <li>Desktop + Mobile</li>
+            <li>100 % éditable</li>
+            <li>Mises à jour régulières</li>
+          </ul>
+          <div class="dash-footer">
+            <span class="price">À partir de <strong>10,79 €</strong></span>
+            <a href="stripe.html" class="btn btn-sm btn-primary">Voir l’offre</a>
+          </div>
+        </article>
+
+        <!-- Revolut -->
+        <article class="dash-card">
+          <div class="dash-card-top">
+            <div class="dash-icon revolut-bg">R</div>
+            <span class="status available">Disponible</span>
+          </div>
+          <h3>Fake Revolut</h3>
+          <p>Fake Revolut : solde, cartes et transactions. Interface mobile pixel-perfect, chaque chiffre éditable.</p>
+          <ul class="dash-tags">
+            <li>iOS + Android</li>
+            <li>100 % éditable</li>
+            <li>Mises à jour régulières</li>
+          </ul>
+          <div class="dash-footer">
+            <span class="price">À partir de <strong>10,79 €</strong></span>
+            <a href="revolut.html" class="btn btn-sm btn-primary">Voir l’offre</a>
+          </div>
+        </article>
+
+        <!-- Phantom -->
+        <article class="dash-card">
+          <div class="dash-card-top">
+            <div class="dash-icon phantom-bg">P</div>
+            <span class="status available">Disponible</span>
+          </div>
+          <h3>Fake Phantom</h3>
+          <p>Fake Phantom : portefeuille crypto & Solana. Interface mobile pixel-perfect, chaque chiffre éditable.</p>
+          <ul class="dash-tags">
+            <li>iOS + Android</li>
+            <li>100 % éditable</li>
+            <li>Mises à jour régulières</li>
+          </ul>
+          <div class="dash-footer">
+            <span class="price">À partir de <strong>8,99 €</strong></span>
+            <a href="phantom.html" class="btn btn-sm btn-primary">Voir l’offre</a>
+          </div>
+        </article>
+
+        <!-- Vinted -->
+        <article class="dash-card">
+          <div class="dash-card-top">
+            <div class="dash-icon vinted-bg">V</div>
+            <span class="status available">Disponible</span>
+          </div>
+          <h3>Fake Vinted</h3>
+          <p>Fake Vinted : marketplace seconde main. Interface mobile pixel-perfect, chaque chiffre éditable.</p>
+          <ul class="dash-tags">
+            <li>Mobile</li>
+            <li>100 % éditable</li>
+            <li>Mises à jour régulières</li>
+          </ul>
+          <div class="dash-footer">
+            <span class="price">À partir de <strong>8,99 €</strong></span>
+            <a href="vinted.html" class="btn btn-sm btn-primary">Voir l’offre</a>
+          </div>
+        </article>
+
+        <!-- Apple Wallet -->
+        <article class="dash-card">
+          <div class="dash-card-top">
+            <div class="dash-icon apple-bg">A</div>
+            <span class="status available">Disponible</span>
+          </div>
+          <h3>Fake Apple Wallet</h3>
+          <p>Fake Apple Wallet : cartes, Apple Pay et transactions. Interface mobile pixel-perfect.</p>
+          <ul class="dash-tags">
+            <li>iOS</li>
+            <li>100 % éditable</li>
+            <li>Mises à jour régulières</li>
+          </ul>
+          <div class="dash-footer">
+            <span class="price">À partir de <strong>5,99 €</strong></span>
+            <a href="apple-wallet.html" class="btn btn-sm btn-primary">Voir l’offre</a>
+          </div>
+        </article>
+
+        <!-- Coming soon -->
+        <article class="dash-card coming-soon">
+          <div class="dash-card-top">
+            <div class="dash-icon coming-bg">+</div>
+            <span class="status soon">Bientôt</span>
+          </div>
+          <h3>Plus de plateformes</h3>
+          <p>FTMO, Whop, Fomo, iPhone Camera et d’autres simulateurs arrivent très bientôt.</p>
+          <ul class="dash-tags">
+            <li>Liste d’attente</li>
+          </ul>
+          <div class="dash-footer">
+            <span class="price">Sur liste d’attente</span>
+            <a href="#cta" class="btn btn-sm btn-ghost">Me prévenir</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Pourquoi MiraBoard</span>
+        <h2>Le plus fidèle. Toujours à jour. 100 % à toi.</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">01</div>
+          <h3>Le clone le plus fidèle</h3>
+          <p>Interface à l’identique. Chaque police, chaque espacement, chaque icône calqué sur la version réelle. Classé parmi les plus précis du marché.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">02</div>
+          <h3>Miroir sous 48 h</h3>
+          <p>Chaque plateforme est mise à jour régulièrement. Si un détail change sur l’interface officielle, il est reproduit rapidement sur MiraBoard.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">03</div>
+          <h3>Chaque chiffre t’appartient</h3>
+          <p>Revenus, commandes, graphiques, soldes — tout est éditable en direct. Tes données restent même après un refresh.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">04</div>
+          <h3>Pensé pour le contenu</h3>
+          <p>Optimisé pour les captures d’écran, les screen recordings TikTok / Instagram / YouTube et les démos clients en live.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="section how">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Processus</span>
+        <h2>Comment ça marche ?</h2>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Choisissez votre dashboard</h3>
+            <p>Sélectionnez parmi Shopify, Stripe, Revolut, Phantom, Vinted, Apple Wallet et les prochaines plateformes.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Choisissez votre offre</h3>
+            <p>Accès 24h pour un besoin ponctuel, ou accès à vie pour un usage illimité et les futures mises à jour.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>Créez votre compte</h3>
+            <p>Paiement sécurisé. Vous êtes immédiatement redirigé vers votre espace personnel pour lancer les simulateurs.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h3>Personnalisez et utilisez</h3>
+            <p>Modifiez les chiffres, la devise, la langue. Vos données restent enregistrées. Prêt pour vos vidéos et présentations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Audience -->
+  <section class="section audience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Pour qui ?</span>
+        <h2>Conçu pour ceux qui ont besoin de crédibilité visuelle</h2>
+      </div>
+      <div class="audience-grid">
+        <div class="audience-card">
+          <h3>Créateurs de contenu</h3>
+          <p>Tournez des vidéos TikTok, Instagram ou YouTube avec des ventes et des soldes ultra-crédibles, sans exposer de vrais comptes.</p>
+        </div>
+        <div class="audience-card">
+          <h3>Freelances e-commerce</h3>
+          <p>Pitcher vos services avec un dashboard concret plutôt qu’un simple PDF ou des captures statiques.</p>
+        </div>
+        <div class="audience-card">
+          <h3>Agences & consultants</h3>
+          <p>Présentez des résultats projetés ou des scénarios sans toucher aux comptes réels de vos clients.</p>
+        </div>
+        <div class="audience-card">
+          <h3>Entrepreneurs en pitch</h3>
+          <p>Montrez à quoi ressemble un vrai dashboard avant d’avoir les chiffres. Idéal pour les démos investisseurs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">FAQ</span>
+        <h2>Vos questions, nos réponses directes</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Qu’est-ce que MiraBoard ?</summary>
+          <p>MiraBoard est un outil de simulation indépendant qui propose des interfaces de dashboards et d’applications (Shopify, Stripe, Revolut, etc.) ultra-fidèles. Vous pouvez y entrer vos propres chiffres pour créer des captures, des vidéos ou des démos crédibles. Ce n’est pas l’original et nous ne sommes affiliés à aucune de ces marques.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Les chiffres restent-ils après un refresh ?</summary>
+          <p>Oui. Vos données sont enregistrées localement dans le navigateur. Vous pouvez fermer l’onglet, revenir plus tard : le dashboard affiche toujours vos nombres. Ce n’est pas un simple « Inspecter l’élément » qui s’efface.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Est-ce vraiment identique à l’original ?</summary>
+          <p>Nous visons un rendu pixel-perfect. Les polices, espacements, icônes et comportements sont calqués sur les versions récentes des plateformes. Un expert regardant une capture ou une vidéo a du mal à voir la différence.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Puis-je l’utiliser pour mes vidéos TikTok / Instagram ?</summary>
+          <p>Oui, c’est l’un des usages principaux. MiraBoard est optimisé pour le format mobile et les screen recordings. Utilisez-le de manière responsable et indiquez si nécessaire qu’il s’agit d’une simulation.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Combien ça coûte ?</summary>
+          <p>Les offres démarrent généralement autour de 5,99 € à 10,79 € pour un accès 24h selon le dashboard. Un accès à vie est également proposé. Les tarifs exacts sont indiqués sur chaque page produit.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Est-ce légal / responsable ?</summary>
+          <p>MiraBoard est un outil de simulation destiné aux créateurs, marketeurs et formateurs. Il ne doit jamais être utilisé pour tromper un tiers, obtenir un financement frauduleux ou se faire passer pour le propriétaire d’un compte réel. Nous demandons un usage responsable.</p>
+        </details>
+        <details class="faq-item">
+          <summary>En quoi c’est différent d’un screenshot ou d’un Figma ?</summary>
+          <p>Un screenshot est statique et rapidement daté. Un fichier Figma demande du travail. MiraBoard est interactif : vous changez les chiffres en live, naviguez dans une interface crédible, et vos données persistent. Parfait pour une démo live ou une vidéo.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA final -->
+  <section id="cta" class="section cta">
+    <div class="container">
+      <div class="cta-box">
+        <h2>Prêt à créer votre premier fake dashboard ?</h2>
+        <p>Créez votre compte en quelques secondes, choisissez votre offre 24h ou à vie, et lancez votre simulateur immédiatement.</p>
+        <div class="cta-actions">
+          <a href="#" class="btn btn-primary btn-lg">Créer mon compte</a>
+          <a href="#dashboards" class="btn btn-outline btn-lg">Voir tous les dashboards</a>
+        </div>
+        <p class="cta-note">Paiement sécurisé · Accès immédiat · Données fictives uniquement</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <span class="logo-mark">M</span>
+            <span class="logo-text">MiraBoard</span>
+          </a>
+          <p>Fake dashboards 1:1 de Shopify, Stripe, Vinted et bien d’autres, avec tes propres chiffres. Pour tes démos, contenus et présentations.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Dashboards</h4>
+          <ul>
+            <li><a href="#dashboards">Tous les dashboards</a></li>
+            <li><a href="#">Fake Shopify</a></li>
+            <li><a href="#">Fake Stripe</a></li>
+            <li><a href="#">Fake Revolut</a></li>
+            <li><a href="#">Fake Phantom</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ressources</h4>
+          <ul>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">Statut</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Légal</h4>
+          <ul>
+            <li><a href="#">Mentions légales</a></li>
+            <li><a href="#">CGU</a></li>
+            <li><a href="#">Confidentialité</a></li>
+            <li><a href="#">Usage responsable</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 MiraBoard. Tous droits réservés. À des fins de divertissement et de démonstration uniquement. Non affilié aux vraies applications.</p>
+        <p class="disclaimer">
+          MiraBoard est un outil de simulation indépendant destiné aux créateurs de contenu et aux marketeurs. 
+          Il n’est ni affilié, ni associé, ni autorisé, ni approuvé par Shopify Inc., Stripe Inc., Revolut Ltd, Apple Inc. 
+          ou toute autre marque mentionnée, et n’a aucun lien officiel avec elles.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
